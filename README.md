@@ -1,4 +1,4 @@
-# The Homebrew tap of Burnout, mimikr, HotDogStand, AllTheTools and OnyxDiskInfo
+# The Homebrew tap of Burnout, mimikr, HotDogStand, AllTheTools, AllTheOddities and OnyxDiskInfo
 
 Homebrew 7 loads a formula or a cask of another tap only when you trust that
 tap. Trust this tap once before you install from it:
@@ -58,6 +58,20 @@ as lsusb, f3probe and caffeinate.
 The formula installs the binary of the release: for macOS on Apple silicon
 and on Intel, and for Linux on arm64 and on x86_64. `scripts/homebrew-formula.sh`
 in the AllTheTools repository writes `Formula/allthetools.rb` from the
+`SHA256SUMS` of each release.
+
+## AllTheOddities
+
+[AllTheOddities](https://github.com/Stiven-Gjekaj/AllTheOddities) is one
+command, `odd`, with niche fixes that helped once, such as the SSH setup of a
+new computer, a trusted HTTPS certificate for localhost, and the password of
+the Wi-Fi network.
+
+    brew install stiven-gjekaj/tap/alltheoddities
+
+The formula installs the binary of the release: for macOS on Apple silicon
+and on Intel, and for Linux on arm64 and on x86_64. `scripts/homebrew-formula.sh`
+in the AllTheOddities repository writes `Formula/alltheoddities.rb` from the
 `SHA256SUMS` of each release.
 
 ## OnyxDiskInfo
