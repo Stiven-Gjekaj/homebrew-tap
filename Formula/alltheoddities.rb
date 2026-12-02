@@ -3,28 +3,28 @@
 class Alltheoddities < Formula
   desc "Niche fixes in one command, odd, for Windows, macOS and Linux"
   homepage "https://github.com/Stiven-Gjekaj/AllTheOddities"
-  version "2026.11.1"
+  version "2026.12.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Stiven-Gjekaj/AllTheOddities/releases/download/v2026.11.1/odd-aarch64-apple-darwin"
-      sha256 "86e794a3f1b14c265db9402bf04bbfb986819dcf251cc1a684b9ee280bd92f7f"
+      url "https://github.com/Stiven-Gjekaj/AllTheOddities/releases/download/v2026.12.0/odd-aarch64-apple-darwin"
+      sha256 "c32788421a9f48285e28235a6f07341a1bfb2a39465e42cb55f8f21556662dcb"
     end
     on_intel do
-      url "https://github.com/Stiven-Gjekaj/AllTheOddities/releases/download/v2026.11.1/odd-x86_64-apple-darwin"
-      sha256 "27a03ee3f23269c886d11f85063935e8c087c2b0aec87798a8fdcffdc8e5e7cc"
+      url "https://github.com/Stiven-Gjekaj/AllTheOddities/releases/download/v2026.12.0/odd-x86_64-apple-darwin"
+      sha256 "2d2285d03fa2a23684a12995aef0d4272189de90886fb54d37fdf28630e340f7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Stiven-Gjekaj/AllTheOddities/releases/download/v2026.11.1/odd-aarch64-unknown-linux-musl"
-      sha256 "b07b019a38e23e88c07668142ef35587636117691433c00d0bdcfdf29e6c5b1d"
+      url "https://github.com/Stiven-Gjekaj/AllTheOddities/releases/download/v2026.12.0/odd-aarch64-unknown-linux-musl"
+      sha256 "602c36252319a9cc33321ff63ac64a59520de28a46ab10253fc1a9d67572d2d4"
     end
     on_intel do
-      url "https://github.com/Stiven-Gjekaj/AllTheOddities/releases/download/v2026.11.1/odd-x86_64-unknown-linux-musl"
-      sha256 "906b840522860bc4ed828219911e96bf89d8804f1d79007278976d604e5996fe"
+      url "https://github.com/Stiven-Gjekaj/AllTheOddities/releases/download/v2026.12.0/odd-x86_64-unknown-linux-musl"
+      sha256 "9b984eb3bcaaaaeed7105715a20c62eca4fdc34b6202ec6af96dc2e3070b80ee"
     end
   end
 
