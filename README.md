@@ -1,4 +1,4 @@
-# The Homebrew tap of Burnout, mimikr, HotDogStand, AllTheTools, AllTheOddities and OnyxDiskInfo
+# The Homebrew tap of Burnout, mimikr, HotDogStand, AllTheTools, AllTheOddities, OnyxDiskInfo and IOloom
 
 Homebrew 7 loads a formula or a cask of another tap only when you trust that
 tap. Trust this tap once before you install from it:
@@ -101,3 +101,17 @@ to this tap.
 
 Report a problem in the
 [issues of Burnout](https://github.com/Stiven-Gjekaj/burnout/issues).
+
+## IOloom
+
+[IOloom](https://github.com/Stiven-Gjekaj/IOloom) is a PLC editor and
+simulator for courses, with electrical schematics.
+
+    brew install --cask stiven-gjekaj/tap/ioloom
+
+The cask installs the macOS application of the release, for Apple silicon and
+Intel, and macOS 12 or later. No paid certificate signs it, so macOS asks
+before it opens it the first time: open System Settings, then Privacy &
+Security, and choose Open Anyway. `scripts/packaging/manifests.js` in the
+IOloom repository writes `Casks/ioloom.rb` from the `SHA256SUMS` of each
+release.
