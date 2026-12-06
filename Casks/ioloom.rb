@@ -3,9 +3,9 @@
 cask "ioloom" do
   arch arm: "-ARM"
 
-  version "1.0.0"
-  sha256 arm:   "d45f7838e509f5c2567d66407d07a58dc14f18f481b432f86e3e6d247e31b800",
-         intel: "12a8f09609cbd37d40a4c908fae7f6413c6870fedc9affa8d8d51ff4c1791e28"
+  version "1.1.0"
+  sha256 arm:   "05f96babdcdd4dbcb4237b8dfae8f6f3f612ab23d17cba626cf327b5de80fa21",
+         intel: "fc197dab223eb886c3cf1b406b0bae718a58d0dca08183cbac5f5b80bd860494"
 
   url "https://github.com/Stiven-Gjekaj/IOloom/releases/download/v#{version}/IOloom_#{version}#{arch}.dmg"
   name "IOloom"
