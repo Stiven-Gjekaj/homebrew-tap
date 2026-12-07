@@ -3,7 +3,7 @@
 class Allthetools < Formula
   desc "The same small tools on Windows, on macOS and on Linux, in one binary"
   homepage "https://github.com/Stiven-Gjekaj/AllTheTools"
-  license "MIT"
+  license "GPL-3.0-or-later"
 
   on_macos do
     on_arm do

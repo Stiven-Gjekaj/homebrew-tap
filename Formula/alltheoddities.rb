@@ -4,7 +4,7 @@ class Alltheoddities < Formula
   desc "Niche fixes in one command, odd, for Windows, macOS and Linux"
   homepage "https://github.com/Stiven-Gjekaj/AllTheOddities"
   version "2026.12.0"
-  license "MIT"
+  license "GPL-3.0-or-later"
 
   on_macos do
     on_arm do

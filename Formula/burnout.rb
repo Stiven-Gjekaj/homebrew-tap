@@ -3,7 +3,7 @@
 class Burnout < Formula
   desc "Writes a bootable USB drive from an ISO or a disk image"
   homepage "https://github.com/Stiven-Gjekaj/burnout"
-  license "MIT"
+  license "GPL-3.0-or-later"
 
   on_macos do
     on_arm do
