@@ -1,4 +1,4 @@
-# The Homebrew tap of Burnout, mimikr, HotDogStand, AllTheTools, AllTheOddities, OnyxDiskInfo and IOloom
+# The Homebrew tap of Burnout, mimikr, HotDogStand, AllTheTools, AllTheOddities, OnyxDiskInfo, IOloom and Stenos
 
 Homebrew 7 loads a formula or a cask of another tap only when you trust that
 tap. Trust this tap once before you install from it:
@@ -115,3 +115,16 @@ before it opens it the first time: open System Settings, then Privacy &
 Security, and choose Open Anyway. `scripts/packaging/manifests.js` in the
 IOloom repository writes `Casks/ioloom.rb` from the `SHA256SUMS` of each
 release.
+
+## Stenos
+
+[Stenos](https://github.com/Stiven-Gjekaj/stenos) is a Discord bot that
+records each person in a voice call on a separate stream and transcribes the
+call on your own computer.
+
+    brew install stiven-gjekaj/tap/stenos
+
+The formula installs the executable of the release: for macOS on Apple silicon
+and for Linux on arm64 and on x86_64. There is no executable for Intel macOS.
+`scripts/package_manifests.py` in the Stenos repository writes
+`Formula/stenos.rb` from the `SHA256SUMS` of each release.
