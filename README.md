@@ -1,4 +1,4 @@
-# The Homebrew tap of Burnout, mimikr, HotDogStand, AllTheTools, AllTheOddities, OnyxDiskInfo, IOloom and Stenos
+# The Homebrew tap of Burnout, mimikr, HotDogStand, AllTheTools, AllTheOddities, OnyxDiskInfo, IOloom, Stenos and Verdikt
 
 Homebrew 7 loads a formula or a cask of another tap only when you trust that
 tap. Trust this tap once before you install from it:
@@ -128,3 +128,16 @@ The formula installs the executable of the release: for macOS on Apple silicon
 and for Linux on arm64 and on x86_64. There is no executable for Intel macOS.
 `scripts/package_manifests.py` in the Stenos repository writes
 `Formula/stenos.rb` from the `SHA256SUMS` of each release.
+
+## Verdikt
+
+[Verdikt](https://github.com/Stiven-Gjekaj/Verdikt) finds the files that your
+game mods overwrite, before you start the game. It reads zip, 7z, BSA and BA2
+archives and mod folders.
+
+    brew install stiven-gjekaj/tap/verdikt
+
+The formula installs the binary of the release: for macOS on Apple silicon
+and on Intel, and for Linux on arm64 and on x86_64. `scripts/homebrew-formula.sh`
+in the Verdikt repository writes `Formula/verdikt.rb` from the `SHA256SUMS`
+of each release.
